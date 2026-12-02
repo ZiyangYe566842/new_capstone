@@ -2,11 +2,30 @@
 
 **Extending explainable machine learning models** — Georgetown University capstone, Ziyang Ye (2023).
 
-[Final presentation (PowerPoint)](https://docs.google.com/presentation/d/1Tbbu6daqGDwSs0euKjy8czNeE2mvfPWs/edit)
+[**Presentation (PPTX)**](Ziyang.pptx) · [Experiment notebooks](src/) · [Python dependencies](requirements.txt)
 
 ## Overview
 
 This project studies how to interpret time-to-event predictions from survival models. It compares SurvSHAP(t) and SurvLIME for time-dependent feature explanations, using simulated survival data and a heart-failure case study. Evaluation includes feature-importance rankings, rank correlation, local accuracy and Brier-score-based predictive evaluation. The project examines existing explainability methods; it does not claim authorship of SurvSHAP(t) or SurvLIME.
+
+## Research workflow
+
+```mermaid
+flowchart LR
+  A[Simulated survival data / heart-failure case study] --> B[Cox PH and random survival forest]
+  B --> C[SurvSHAP t]
+  B --> D[SurvLIME]
+  C --> E[Time-dependent feature explanations]
+  D --> E
+  E --> F[Rank agreement and local accuracy]
+  B --> G[Brier score evaluation]
+```
+
+## Visual overview
+
+![Kaplan–Meier survival curves estimated from the archived simulated data](docs/images/simulated-survival.svg)
+
+*Descriptive Kaplan–Meier curves calculated from the repository's complex-hazard simulation data. This visualization is newly derived from the archived data; it is not an original model-comparison result.*
 
 ## Explore the code
 
