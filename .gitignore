@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.RData
+.Rhistory
+.venv/
+.env
+src/pickles/
+src/mnist_data/
+src/shap/
+*.pkl
+*.pickle
+*.joblib
+data/exp3_heart_failure_dataset.csv
